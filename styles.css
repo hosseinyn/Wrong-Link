@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Ancizar+Sans:ital,wght@0,100..1000;1,100..1000&family=Nerko+One&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Nerko One", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+html {
+  height: 100%;
+}
+
+
+body{
+    background-image: linear-gradient(to top, #30cfd0 0%, #330867 100%);
+    width: 450px;
+    height: 600px;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow-x: hidden;
+    overflow-y: scroll !important;
+}
+
+.box{
+    min-height: 320px;
+    width: 400px;
+    background-color: #fff;
+    border-radius: 8px;
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+    padding-top: 40px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.box p{
+    color: #c99701;
+    font-size: 12.8px;
+}
+
+.box h1{
+    font-size: 42px;
+}
+
+.box label{
+    margin-right: 202px;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.box input{
+    width: 300px;
+    padding: 10px;
+    border-radius: 5px;
+    outline: none;
+    border: 0;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+.box button{
+    margin-top: 20px;
+    width: 130px;
+    height: 36px;
+    background-color: #0a7fec;
+    color: #fff;
+    border-radius: 6px;
+    border: 0;
+    outline: none;
+    cursor: pointer;
+}
+
+.alert-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.green-alert{
+    font-size: 14.5px;
+    color: #22a607;
+    margin-top: 15px;
+}
+
+.red-alert{
+    font-size: 14.5px;
+    color: #ff0000;
+    margin-top: 15px;
+}
